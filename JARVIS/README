@@ -1,0 +1,60 @@
+IMPORTANT
+READ ALL THE STEPS AND START YOUR PROJECT 
+
+DESCRIPTION
+
+IT IS AN BASIC MODEL OF JARVIS WHICH CAN DO MINIMAL AMOUNT OF WORK AND IT STORES AND USERS ACTIVITY DATA USE IT LATER AND THERE WON'T BE LEAVE OF DATA UNLESS THE API OR ACCESS IS PROVIDED OR USED BY SOMEONE 
+
+CAUTION
+DON'T SHARE ANY API KEY AND ACCESS KEY WHICH MAY LEAD TO LEAK OF DATA 
+
+STEP 1
+install python from official website 
+
+STEP 2
+use a python version of 3.10.11
+
+STEP 3
+if it ask for pip upgrade do it and go for STEP 4 or skip STEP 3 
+
+STEP 4
+pip install speechrecognition pyttsx3 opencv-python face_recognition pyautogui
+
+STEP 5 
+i am using vs code as environment to run 
+
+STEP 6
+create an folder in name of jarvis
+
+STEP 7
+if i ask for python extension do it in an extension area and then try to run the program 
+
+STEP 8
+NOTICE: check the code is in autosave because it will easy to execute to run the code by refreshing the page itself 
+
+STEP 9
+pip install openai elevanlabs opencv-python face-recognition numpy pyttsx3 flask pyQt5 speechrecognition psutil face_recognition pyautogui wikipedia pyaudio pvporcupine sounddevice
+
+STEP 10
+create an openai API KEY AND replace it
+
+STEP 11
+create an pivoice account and get a ACCESS_KEY and replace it in code
+
+STEP 12 
+To run the project "python jarvis.py"
+
+STEP 13
+Run it in cmd as admin "ipconfig"
+
+STEP 14
+copy the url and run it in mobile to see it 
+
+STEP 15
+Add the clear jpg of the user to run or to start the engine 
+
+STEP 16
+Add the photo inside the faces folder and save it as user.jpg
+
+STEP 17
+create an elevenlab account and copy and paste the API_KEY 
